@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1771776372125,
+      "tag": "0000_lumpy_caretaker",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1771776618945,
+      "tag": "0001_brainy_oracle",
+      "breakpoints": true
+    }
+  ]
+}
